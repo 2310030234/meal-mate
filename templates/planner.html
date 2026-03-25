@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meal Planner</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+            width: 200px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #ff7e5f;
+            border: none;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 15px;
+            color: white;
+            background: #333;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>📅 Weekly Meal Planner</h2>
+
+<form action="/save_plan" method="POST">
+    <input type="text" name="monday" placeholder="Monday"><br>
+    <input type="text" name="tuesday" placeholder="Tuesday"><br>
+    <input type="text" name="wednesday" placeholder="Wednesday"><br>
+    <input type="text" name="thursday" placeholder="Thursday"><br>
+    <input type="text" name="friday" placeholder="Friday"><br>
+    <input type="text" name="saturday" placeholder="Saturday"><br>
+    <input type="text" name="sunday" placeholder="Sunday"><br><br>
+
+    <button type="submit">Save Plan</button>
+</form>
+
+<a href="/" class="back">⬅ Back</a>
+
+</body>
+</html>

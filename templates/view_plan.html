@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Plan</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        .card {
+            background: white;
+            margin: 10px auto;
+            padding: 15px;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background: #333;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>📋 Your Weekly Plan</h2>
+
+<div class="card">
+<p>Monday: {{ plan.monday }}</p>
+<p>Tuesday: {{ plan.tuesday }}</p>
+<p>Wednesday: {{ plan.wednesday }}</p>
+<p>Thursday: {{ plan.thursday }}</p>
+<p>Friday: {{ plan.friday }}</p>
+<p>Saturday: {{ plan.saturday }}</p>
+<p>Sunday: {{ plan.sunday }}</p>
+</div>
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>
